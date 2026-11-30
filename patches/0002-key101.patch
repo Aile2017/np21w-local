@@ -1,4 +1,4 @@
-From e4031ced63c5172ee3b0a940ac6528d65d7da6d4 Mon Sep 17 00:00:00 2001
+From f627b06642a10dd83f8182a6c675ea037383fae4 Mon Sep 17 00:00:00 2001
 From: np21w local patches <noreply@example.invalid>
 Date: Sun, 15 Nov 2026 16:16:29 +0900
 Subject: [PATCH 2/3] Treat AX keyboard (type 7) like 101 when auto-detecting
@@ -10,10 +10,10 @@ From np21w-rev107-key101.diff (win9x/np2.cpp, win9x/winkbd.cpp).
  2 files changed, 156 insertions(+), 3 deletions(-)
 
 diff --git a/win9x/np2.cpp b/win9x/np2.cpp
-index 687ab16..8401c98 100644
+index e987217..982ba4e 100644
 --- a/win9x/np2.cpp
 +++ b/win9x/np2.cpp
-@@ -4121,7 +4121,7 @@ void loadNP2INI(const OEMCHAR *fname){
+@@ -4128,7 +4128,7 @@ void loadNP2INI(const OEMCHAR *fname){
  			np2oscfg.KEYBOARD = KEY_PC98;
  			xrollkey = !xrollkey;
  		}
@@ -22,7 +22,7 @@ index 687ab16..8401c98 100644
  			np2oscfg.KEYBOARD = KEY_KEY101;
  		}
  		else {
-@@ -4537,7 +4537,7 @@ int WINAPI WinMain(HINSTANCE hInstance, HINSTANCE hPrevInst,
+@@ -4544,7 +4544,7 @@ int WINAPI WinMain(HINSTANCE hInstance, HINSTANCE hPrevInst,
  			np2oscfg.KEYBOARD = KEY_PC98;
  			xrollkey = !xrollkey;
  		}

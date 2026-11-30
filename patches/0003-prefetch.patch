@@ -1,4 +1,4 @@
-From 847e9ea8a7bdfe98119ddda441f27acfcdd77fd3 Mon Sep 17 00:00:00 2001
+From acf34223c8b573d21c54b0fbb336380eaf3e432f Mon Sep 17 00:00:00 2001
 From: np21w local patches <noreply@example.invalid>
 Date: Sun, 15 Nov 2026 16:16:29 +0900
 Subject: [PATCH 3/3] Emulate the 386/486 prefetch queue (Wizardry 7 DS.EXE
